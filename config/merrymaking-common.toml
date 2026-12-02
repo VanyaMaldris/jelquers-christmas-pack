@@ -1,0 +1,18 @@
+#Enable mobs to spawn wearing Christmas sweaters and hats. Set to False to disable
+mob_wear_christmas_armor = true
+#Enable mobs wearing Christmas sweaters and hats to drop them upon death. Set to False to disable
+mob_drop_christmas_armor = true
+#Enable Christmas Creepers to spawn naturally in the world. Set to False to disable
+christmas_creeper_spawn = true
+#Enable all versions of Ugly Christmas Armor to show in the Creative Tab. Set to False to disable
+show_all_armors_in_tab = true
+#Enable falling snow to change stairs. Set to False to disable
+change_stairs_with_snowfall = true
+#Enable the jingle bell sound when a horse is wearing the Holiday Harness. Set to False to disable
+jingle_the_bells = true
+#Interval between jingle bell sounds, in ticks. 20 ticks = 1 second.
+# Default: 6
+# Range: 1 ~ 100
+jingle_bells_interval = 6
+#Enable the Horse-Drawn Sleigh to fly when the horse is wearing the Holiday Harness. Set to False to disable
+sleigh_flight = true
