@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "name": "Jelquers Christmas",
-  "version": "2026-12-03-9186f464",
-  "generated": "2026-12-03T02:02:29.189Z",
+  "version": "2026-12-03-3e2cb647",
+  "generated": "2026-12-03T03:22:22.729Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -4305,19 +4305,6 @@
         "id": "tanukidecor",
         "name": "Tanuki Decor",
         "version": "21.1.0.2",
-        "loader": "neoforge"
-      }
-    },
-    {
-      "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
-      "sha256": "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1",
-      "size": 451757,
-      "asset": "cf188c70e7dd94f6e3a81cef9fe99f11.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/cf188c70e7dd94f6e3a81cef9fe99f11.jar",
-      "mod": {
-        "id": "tectonic",
-        "name": "Tectonic",
-        "version": "3.0.28",
         "loader": "neoforge"
       }
     },
