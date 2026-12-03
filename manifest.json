@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "name": "Jelquers Christmas",
-  "version": "2026-12-02-90a313e8",
-  "generated": "2026-12-02T06:44:28.973Z",
+  "version": "2026-12-03-9186f464",
+  "generated": "2026-12-03T02:02:29.189Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -1434,18 +1434,6 @@
       "sha256": "2369b1a0ef4703d91f9345abc2f3a37bdf30247b4e9f6fdfd8e3ed4a97c6c685",
       "size": 1984,
       "url": "https://raw.githubusercontent.com/VanyaMaldris/jelquers-christmas-pack/main/config/bobby.conf?v=2369b1a0ef4703d9"
-    },
-    {
-      "path": "config/bookofdragons-client.toml",
-      "sha256": "7bd9305eef81bf695b01016ee5e0fd666e7ce09c18bf0c477657e39637909c35",
-      "size": 6201,
-      "url": "https://raw.githubusercontent.com/VanyaMaldris/jelquers-christmas-pack/main/config/bookofdragons-client.toml?v=7bd9305eef81bf69"
-    },
-    {
-      "path": "config/bookofdragons-common.toml",
-      "sha256": "44da009c1f444119e37bcf35f53bc13e74a0a4046c0770c1aad441a6c5572eaf",
-      "size": 2355,
-      "url": "https://raw.githubusercontent.com/VanyaMaldris/jelquers-christmas-pack/main/config/bookofdragons-common.toml?v=44da009c1f444119"
     },
     {
       "path": "config/brewinandchewin-client.toml",
@@ -3303,19 +3291,6 @@
         "id": "block_factorys_bosses",
         "name": "Bosses'Rise",
         "version": "2.1.2",
-        "loader": "neoforge"
-      }
-    },
-    {
-      "path": "mods/bookofdragons-1.4.2-1.21.1.jar",
-      "sha256": "68a1a46931ee2902ee9e1c7763ede6b4fe203343e3c2fcfb2b4a8fcadbb0ed82",
-      "size": 13711192,
-      "asset": "68a1a46931ee2902ee9e1c7763ede6b4.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/68a1a46931ee2902ee9e1c7763ede6b4.jar",
-      "mod": {
-        "id": "bookofdragons",
-        "name": "Book of Dragons",
-        "version": "1.4.2-1.21.1",
         "loader": "neoforge"
       }
     },
