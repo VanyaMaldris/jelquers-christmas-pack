@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.1",
-  "generated": "2026-12-04T02:22:51.129Z",
+  "generated": "2026-12-04T02:42:21.641Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -4062,32 +4062,6 @@
       }
     },
     {
-      "path": "mods/niftycarts-21.1.1.jar",
-      "sha256": "ed999ceca5abd949d7bcc00baa83e270440f4e56c778e404c0686900d20d9ae2",
-      "size": 621307,
-      "asset": "ed999ceca5abd949d7bcc00baa83e270.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/ed999ceca5abd949d7bcc00baa83e270.jar",
-      "mod": {
-        "id": "niftycarts",
-        "name": "NiftyCarts",
-        "version": "21.1.1",
-        "loader": "fabric"
-      }
-    },
-    {
-      "path": "mods/niftycrats-x-farmers-delight-(seed-drill)-1.0.jar",
-      "sha256": "1670d4de9a39e1028df0824ad0e33f8ebb0b1d979c1610b633e57ebdbfba98ae",
-      "size": 7817,
-      "asset": "1670d4de9a39e1028df0824ad0e33f8e.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/1670d4de9a39e1028df0824ad0e33f8e.jar",
-      "mod": {
-        "id": "mr_niftycrats_xfarmersdelightseeddrill",
-        "name": "NiftyCrats X Farmer's Delight (Seed Drill)",
-        "version": "1.0",
-        "loader": "fabric"
-      }
-    },
-    {
       "path": "mods/ok_zoomer-neo-10.0.0-beta.13.jar",
       "sha256": "61da322358127329d40b36a028faa7d91c370a3708e08becf1f1b8b242c5eb61",
       "size": 208085,
@@ -4409,6 +4383,19 @@
         "id": "trashslot",
         "name": "TrashSlot",
         "version": "21.1.11",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/trotting_wagons-21.0.2.jar",
+      "sha256": "5a09aca4cd34b7bcb732d9f751d94fac8d899fb830af50d1ebd41e0c7a9d9d9c",
+      "size": 1396114,
+      "asset": "5a09aca4cd34b7bcb732d9f751d94fac.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/5a09aca4cd34b7bcb732d9f751d94fac.jar",
+      "mod": {
+        "id": "trotting_wagons",
+        "name": "Trotting Wagons",
+        "version": "21.0.2",
         "loader": "neoforge"
       }
     },
