@@ -7,6 +7,7 @@ Added OPAC Team Claims 1.7.0
 Added Create O' Plenty 3.0
 Added PuzzlesLib 21.1.66
 Added Forge Config API Port 21.1.6
+Added Bobby 5.2.4.1
 -1.0.1-
 Removed AktikorCarts Redux 1.2.4
 Added Trotting Wagons 21.0.2
