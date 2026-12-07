@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "name": "Jelquers Christmas",
-  "version": "1.0.1",
-  "generated": "2026-12-04T02:42:21.641Z",
+  "version": "1.0.1a",
+  "generated": "2026-12-07T06:19:02.762Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -2697,6 +2697,19 @@
       }
     },
     {
+      "path": "mods/CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+      "sha256": "8106343cf01ed912ce100c3705cebd29c21d5d98d4ab248a70e905fe5d54eccb",
+      "size": 45837,
+      "asset": "8106343cf01ed912ce100c3705cebd29.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/8106343cf01ed912ce100c3705cebd29.jar",
+      "mod": {
+        "id": "createoplenty",
+        "name": "Create O' Plenty",
+        "version": "3.0",
+        "loader": "neoforge"
+      }
+    },
+    {
       "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
       "sha256": "51f7bacd997e7821bf927a96939c901dd3b8f6d5310fda672dc01140a6192da9",
       "size": 1240248,
@@ -2706,6 +2719,19 @@
         "id": "creativecore",
         "name": "CreativeCore",
         "version": "2.13.56",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/EasyMagic-v21.1.4-1.21.1-NeoForge.jar",
+      "sha256": "e641a83dcd0dd1a66c545069a706349df94f5b64dc5a252944596439009a699f",
+      "size": 143992,
+      "asset": "e641a83dcd0dd1a66c545069a706349d.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/e641a83dcd0dd1a66c545069a706349d.jar",
+      "mod": {
+        "id": "easymagic",
+        "name": "Easy Magic",
+        "version": "21.1.4",
         "loader": "neoforge"
       }
     },
@@ -2759,6 +2785,19 @@
         "name": "FokusAPI",
         "version": "4.9",
         "loader": "fabric"
+      }
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+      "sha256": "1fffe12e3e8343ef52d306ee29f7d6f6724d47a185a375c4a3c75aab3894c68d",
+      "size": 104654,
+      "asset": "1fffe12e3e8343ef52d306ee29f7d6f6.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/1fffe12e3e8343ef52d306ee29f7d6f6.jar",
+      "mod": {
+        "id": "forgeconfigapiport",
+        "name": "Forge Config API Port",
+        "version": "21.1.6",
+        "loader": "neoforge"
       }
     },
     {
@@ -3005,6 +3044,19 @@
         "id": "vanillabackport",
         "name": "VanillaBackport",
         "version": "1.2.2",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "sha256": "f9bea7865d57c0f32075fc1e8b760d048cf77513c8d93fa41c181ad190eb4449",
+      "size": 76670,
+      "asset": "f9bea7865d57c0f32075fc1e8b760d04.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/f9bea7865d57c0f32075fc1e8b760d04.jar",
+      "mod": {
+        "id": "visualworkbench",
+        "name": "Visual Workbench",
+        "version": "21.1.2",
         "loader": "neoforge"
       }
     },
@@ -4075,6 +4127,32 @@
       }
     },
     {
+      "path": "mods/opac-team-claims-neoforge-1.21.1-v1.7.0.jar",
+      "sha256": "8c84161d12cd07eac0917406f1fd909bcc166abcb6bf770f6702aecb19036e20",
+      "size": 2514192,
+      "asset": "8c84161d12cd07eac0917406f1fd909b.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/8c84161d12cd07eac0917406f1fd909b.jar",
+      "mod": {
+        "id": "openpartiesandclaims",
+        "name": "Open Parties and Claims: Team Claims",
+        "version": "1.7.0+opac.0.32.7",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+      "sha256": "55891dca028337ede5ac540aff8362ecf946c3e00ca39818485eed7636298f96",
+      "size": 2051671,
+      "asset": "55891dca028337ede5ac540aff8362ec.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/55891dca028337ede5ac540aff8362ec.jar",
+      "mod": {
+        "id": "openpartiesandclaims",
+        "name": "Open Parties and Claims",
+        "version": "0.34.1",
+        "loader": "neoforge"
+      }
+    },
+    {
       "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
       "sha256": "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256",
       "size": 1223197,
@@ -4123,6 +4201,19 @@
         "id": "polymorph",
         "name": "Polymorph",
         "version": "1.1.0+1.21.1",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2",
+      "size": 1451120,
+      "asset": "cb02de7e1d4a133746ec7b43a64eddc2.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/cb02de7e1d4a133746ec7b43a64eddc2.jar",
+      "mod": {
+        "id": "puzzleslib",
+        "name": "Puzzles Lib",
+        "version": "21.1.66",
         "loader": "neoforge"
       }
     },
@@ -4397,19 +4488,6 @@
         "name": "Trotting Wagons",
         "version": "21.0.2",
         "loader": "neoforge"
-      }
-    },
-    {
-      "path": "mods/usefulsnowball-2.0.jar",
-      "sha256": "1c67dc3f128f458e9fc34fc8ae206bd6bb9f0534a84a9ff4c7f8eb54f8c9a5b6",
-      "size": 86449,
-      "asset": "1c67dc3f128f458e9fc34fc8ae206bd6.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/1c67dc3f128f458e9fc34fc8ae206bd6.jar",
-      "mod": {
-        "id": "mr_usefulsnowball",
-        "name": "Useful Snowball",
-        "version": "2.0",
-        "loader": "fabric"
       }
     },
     {

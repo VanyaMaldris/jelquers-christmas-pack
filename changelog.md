@@ -1,2 +1,23 @@
-Removed Book of Dragons
-Removed Tetonic
+-1.0.1a-
+Removed Useful Snowball 2.0
+Added Easy Magic 21.1.4
+Added Visual Workbench 21.1.2
+Added OPAC 0.34.1
+Added OPAC Team Claims 1.7.0
+Added Create O' Plenty 3.0
+Added PuzzlesLib 21.1.66
+Added Forge Config API Port 21.1.6
+-1.0.1-
+Removed AktikorCarts Redux 1.2.4
+Added Trotting Wagons 21.0.2
+Added Sit 1.4
+Added Crawl 0.14.9
+Added Decorationx Christmas 1.2.0
+Added Useful Snowball 2.0
+Added FokusAPI 4.9
+Updated Immersive Screens 0.5.4
+
+-1.0.0-
+Removed Book of Dragons 1.4.2
+Removed Fauna Engine 1.3
+Removed Tectonic 3.0.28
