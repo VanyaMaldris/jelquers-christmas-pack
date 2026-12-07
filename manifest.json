@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.1a",
-  "generated": "2026-12-07T08:33:56.745Z",
+  "generated": "2026-12-07T11:16:47.452Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -3347,16 +3347,16 @@
       }
     },
     {
-      "path": "mods/bobby-5.2.4.1+mc1.21.jar",
-      "sha256": "06db885914f6a4153ec2351e7b5485c984b2ba39ef2e06e867263734eda3796a",
-      "size": 863337,
-      "asset": "06db885914f6a4153ec2351e7b5485c9.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/06db885914f6a4153ec2351e7b5485c9.jar",
+      "path": "mods/bobby_reneoforged-5.2.4-0.4+mc1.21.jar",
+      "sha256": "0e8738cf8355fe3b9211595c5427b0248a55edc13b83dcc9c5e689c3bd0752ee",
+      "size": 1199051,
+      "asset": "0e8738cf8355fe3b9211595c5427b024.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/0e8738cf8355fe3b9211595c5427b024.jar",
       "mod": {
         "id": "bobby",
-        "name": "Bobby",
-        "version": "5.2.4.1+mc1.21",
-        "loader": "fabric"
+        "name": "Bobby ReNeoForged",
+        "version": "5.2.4-0.4+mc1.21",
+        "loader": "neoforge"
       }
     },
     {
@@ -4192,11 +4192,11 @@
       }
     },
     {
-      "path": "mods/physics-mod-pro-v188k-neoforge-mc-1.21.1-snowfix-final.jar",
-      "sha256": "605323015988518ed7c1ce40b909c9fea976c262cf221980f8b2999ac19c848e",
-      "size": 94193013,
-      "asset": "605323015988518ed7c1ce40b909c9fe.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/605323015988518ed7c1ce40b909c9fe.jar",
+      "path": "mods/physics-mod-pro-v188k-neoforge-mc-1.21.1-snowfix-bobby.jar",
+      "sha256": "1038c3b362f56165967e63284cfa1c4b46d6289687771262eff6e044763750bf",
+      "size": 94194949,
+      "asset": "1038c3b362f56165967e63284cfa1c4b.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/1038c3b362f56165967e63284cfa1c4b.jar",
       "mod": {
         "id": "physicsmod",
         "name": "Physics Mod",
