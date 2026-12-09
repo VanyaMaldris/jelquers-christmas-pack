@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.1a",
-  "generated": "2026-12-08T07:25:33.762Z",
+  "generated": "2026-12-09T11:15:26.994Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -3828,11 +3828,11 @@
       }
     },
     {
-      "path": "mods/immersivescreens-neoforge-mc1.21.1-0.5.4.jar",
-      "sha256": "b4e14d57b194b81225a935afc899bb52f8895b894a2babe71cf63d6fa40e3ef0",
-      "size": 24878732,
-      "asset": "b4e14d57b194b81225a935afc899bb52.jar",
-      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/b4e14d57b194b81225a935afc899bb52.jar",
+      "path": "mods/immersivescreens-neoforge-mc1.21.1-0.5.4-stockfix.jar",
+      "sha256": "88584eddb8877a0dcc287de48f797f273f6dcd0e49326634b055ed553aa8b1d8",
+      "size": 24883959,
+      "asset": "88584eddb8877a0dcc287de48f797f27.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/88584eddb8877a0dcc287de48f797f27.jar",
       "mod": {
         "id": "immersivescreens",
         "name": "Immersive Screens",
