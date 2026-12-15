@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.2",
-  "generated": "2026-12-15T05:08:56.425Z",
+  "generated": "2026-12-15T05:42:26.086Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -3785,6 +3785,19 @@
         "id": "framework",
         "name": "Framework",
         "version": "0.13.11",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "sha256": "8038ec768a3695873d0fc1c1cf9ca008dbc5d9581a8d77b3a1cd708c767dc89a",
+      "size": 949827,
+      "asset": "8038ec768a3695873d0fc1c1cf9ca008.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/8038ec768a3695873d0fc1c1cf9ca008.jar",
+      "mod": {
+        "id": "fusion",
+        "name": "Fusion",
+        "version": "1.3.17",
         "loader": "neoforge"
       }
     },

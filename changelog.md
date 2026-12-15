@@ -6,6 +6,7 @@ Added Olafs Relatively Placed Blocks 2.2.0
 Added Studious Keybinds 1.0.8
 Added SuperMartijn642's Config Lib 1.1.8
 Added SuperMartijn642's Core Lib 1.1.28
+Added Fusion 1.3.17
 
 -1.0.1a-
 Removed Useful Snowball 2.0
