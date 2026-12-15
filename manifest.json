@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.2",
-  "generated": "2026-12-15T06:03:11.300Z",
+  "generated": "2026-12-15T06:17:19.088Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -4722,6 +4722,19 @@
         "name": "WaystonesSable",
         "version": "1.0.7",
         "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/wood_cutter-2.0.jar",
+      "sha256": "e4175e0df5704a69823b94a0c02f57832addcaf6635415da8a898965fe9acea7",
+      "size": 244804,
+      "asset": "e4175e0df5704a69823b94a0c02f5783.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/e4175e0df5704a69823b94a0c02f5783.jar",
+      "mod": {
+        "id": "mr_wood_cutter",
+        "name": "Woodcutter",
+        "version": "2.0",
+        "loader": "fabric"
       }
     },
     {
