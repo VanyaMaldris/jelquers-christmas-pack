@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.2",
-  "generated": "2026-12-15T04:35:14.342Z",
+  "generated": "2026-12-15T04:42:31.417Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -3685,6 +3685,19 @@
       }
     },
     {
+      "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+      "sha256": "157713eab27c50b8d4b3f556a766165b71551c824dddda9ac8ca8defb41e7556",
+      "size": 2086886,
+      "asset": "157713eab27c50b8d4b3f556a766165b.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/157713eab27c50b8d4b3f556a766165b.jar",
+      "mod": {
+        "id": "diegesis",
+        "name": "Diegesis",
+        "version": "1.0.0-beta.27",
+        "loader": "neoforge"
+      }
+    },
+    {
       "path": "mods/displaydelight-1.7.0.jar",
       "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c",
       "size": 1144367,
@@ -4487,6 +4500,19 @@
         "id": "studiouskeybinds",
         "name": "Studious Keybinds",
         "version": "1.0.8-beta.1",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "sha256": "1a57d3e480ac568f86d5259d9967009f045e8eedcdcec4f4377352166793ceef",
+      "size": 594133,
+      "asset": "1a57d3e480ac568f86d5259d9967009f.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/1a57d3e480ac568f86d5259d9967009f.jar",
+      "mod": {
+        "id": "supermartijn642corelib",
+        "name": "SuperMartijn642's Core Lib",
+        "version": "1.1.28",
         "loader": "neoforge"
       }
     },
