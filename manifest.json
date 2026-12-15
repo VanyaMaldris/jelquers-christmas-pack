@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.2",
-  "generated": "2026-12-15T05:59:04.339Z",
+  "generated": "2026-12-15T06:02:06.159Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -3460,6 +3460,19 @@
         "id": "cluttered",
         "name": "Cluttered",
         "version": "3.0.3-1.21.1",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/codxlib-1.6.1-neoforge+1.21.1.jar",
+      "sha256": "15d9052888ad8b0db4719eb1aa4a409b892a4f9314e68169ad1848bbe1e1db52",
+      "size": 193045,
+      "asset": "15d9052888ad8b0db4719eb1aa4a409b.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/15d9052888ad8b0db4719eb1aa4a409b.jar",
+      "mod": {
+        "id": "codxlib",
+        "name": "CodxLib",
+        "version": "1.6.1",
         "loader": "neoforge"
       }
     },
