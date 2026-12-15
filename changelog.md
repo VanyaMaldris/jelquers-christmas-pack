@@ -1,3 +1,10 @@
+-1.0.2-
+Added Rechiseled 1.3.0
+Added Load My F***ing Tags
+Added Deck the Fir 1.0.0
+Added Olafs Relatively Placed Blocks 2.2.0
+Added Studious Keybinds 1.0.8
+
 -1.0.1a-
 Removed Useful Snowball 2.0
 Added Easy Magic 21.1.4
