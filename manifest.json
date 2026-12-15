@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Jelquers Christmas",
   "version": "1.0.2",
-  "generated": "2026-12-15T04:42:31.417Z",
+  "generated": "2026-12-15T05:08:56.425Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -4500,6 +4500,19 @@
         "id": "studiouskeybinds",
         "name": "Studious Keybinds",
         "version": "1.0.8-beta.1",
+        "loader": "neoforge"
+      }
+    },
+    {
+      "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
+      "size": 207514,
+      "asset": "d2ba7b839a2268e4e223457e813d11aa.jar",
+      "url": "https://github.com/VanyaMaldris/jelquers-christmas-pack/releases/download/pack-files/d2ba7b839a2268e4e223457e813d11aa.jar",
+      "mod": {
+        "id": "supermartijn642configlib",
+        "name": "SuperMartijn642's Config Library",
+        "version": "1.1.8",
         "loader": "neoforge"
       }
     },
